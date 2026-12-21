@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\cc sosha\\Documents\\projects\\NetWatchApp\\NetWatchApp\\NetWatchApp.csproj": {}
+    "C:\\Users\\cc sosha\\Documents\\NetWatchApp\\NetWatchApp\\NetWatchApp.csproj": {}
   },
   "projects": {
-    "C:\\Users\\cc sosha\\Documents\\projects\\NetWatchApp\\NetWatchApp\\NetWatchApp.csproj": {
+    "C:\\Users\\cc sosha\\Documents\\NetWatchApp\\NetWatchApp\\NetWatchApp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\cc sosha\\Documents\\projects\\NetWatchApp\\NetWatchApp\\NetWatchApp.csproj",
+        "projectUniqueName": "C:\\Users\\cc sosha\\Documents\\NetWatchApp\\NetWatchApp\\NetWatchApp.csproj",
         "projectName": "NetWatchApp",
-        "projectPath": "C:\\Users\\cc sosha\\Documents\\projects\\NetWatchApp\\NetWatchApp\\NetWatchApp.csproj",
+        "projectPath": "C:\\Users\\cc sosha\\Documents\\NetWatchApp\\NetWatchApp\\NetWatchApp.csproj",
         "packagesPath": "C:\\Users\\cc sosha\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\cc sosha\\Documents\\projects\\NetWatchApp\\NetWatchApp\\obj\\",
+        "outputPath": "C:\\Users\\cc sosha\\Documents\\NetWatchApp\\NetWatchApp\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\cc sosha\\AppData\\Roaming\\NuGet\\NuGet.Config",
