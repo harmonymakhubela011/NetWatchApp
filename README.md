@@ -1,4 +1,4 @@
-# NetWatchApp
+# NetWatch
 
 A C# Windows Forms app that scans my home network and lists the devices on it.
 
