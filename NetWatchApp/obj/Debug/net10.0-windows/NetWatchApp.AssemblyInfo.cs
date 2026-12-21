@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NetWatchApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4bee886fac23671eedac1e0345d633f5a973a15a")]
 [assembly: System.Reflection.AssemblyProductAttribute("NetWatchApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NetWatchApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

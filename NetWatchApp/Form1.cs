@@ -19,6 +19,7 @@ namespace NetWatchApp
         {
             InitializeComponent();
             Text = "NetWatch";
+            Icon = System.Drawing.Icon.ExtractAssociatedIcon(Application.ExecutablePath);
             Width = 600;
             Height = 450;
 

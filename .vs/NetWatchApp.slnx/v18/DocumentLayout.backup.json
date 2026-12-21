@@ -7,6 +7,10 @@
       "RelativeMoniker": "D:0:0:{6843597A-19FC-4AC0-9D00-2A8015F9E83E}|NetWatchApp\\NetWatchApp.csproj|solutionrelative:netwatchapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{6843597A-19FC-4AC0-9D00-2A8015F9E83E}|NetWatchApp\\NetWatchApp.csproj|c:\\users\\cc sosha\\documents\\netwatchapp\\netwatchapp\\netwatchapp.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{6843597A-19FC-4AC0-9D00-2A8015F9E83E}|NetWatchApp\\NetWatchApp.csproj|solutionrelative:netwatchapp\\netwatchapp.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{BB4C4184-7E02-4D70-96B9-8C9ECC249130}|NetWatchApp\\NetWatchApp.csproj|C:\\Users\\cc sosha\\Documents\\NetWatchApp\\netwatchapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{BB4C4184-7E02-4D70-96B9-8C9ECC249130}|NetWatchApp\\NetWatchApp.csproj|solutionrelative:netwatchapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
@@ -18,8 +22,21 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NetWatchApp",
+              "DocumentMoniker": "C:\\Users\\cc sosha\\Documents\\NetWatchApp\\NetWatchApp\\NetWatchApp.csproj",
+              "RelativeDocumentMoniker": "NetWatchApp\\NetWatchApp.csproj",
+              "ToolTip": "C:\\Users\\cc sosha\\Documents\\NetWatchApp\\NetWatchApp\\NetWatchApp.csproj",
+              "RelativeToolTip": "NetWatchApp\\NetWatchApp.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-21T16:03:53.459Z",
+              "EditorCaption": "",
+              "OwnerCaption": "NetWatchApp"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -28,7 +45,7 @@
               "RelativeDocumentMoniker": "NetWatchApp\\Form1.cs",
               "ToolTip": "C:\\Users\\cc sosha\\Documents\\NetWatchApp\\NetWatchApp\\Form1.cs*",
               "RelativeToolTip": "NetWatchApp\\Form1.cs*",
-              "ViewState": "AgIAAFgAAAAAAAAAAAAAAFgAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwBUAAABZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-21T13:43:54.351Z",
               "EditorCaption": "",
@@ -36,7 +53,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Form1.cs [Design]",
               "DocumentMoniker": "C:\\Users\\cc sosha\\Documents\\NetWatchApp\\NetWatchApp\\Form1.cs",
               "RelativeDocumentMoniker": "NetWatchApp\\Form1.cs",
